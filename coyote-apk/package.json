@@ -1,0 +1,17 @@
+{
+  "name": "coyote-btc-apk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "dglab-kit": "^1.0.7",
+    "mqtt": "^5.18.0",
+    "qrcode-generator": "^1.4.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
