@@ -1,0 +1,8 @@
+node_modules/
+android/build/
+dist/
+coyote-apk/android/assets/
+coyote-apk/dist/
+*.log
+*.keystore
+.DS_Store
